@@ -1,0 +1,13 @@
+{
+  "dates_cover": "Du 30 novembre au 4 décembre 2026",
+  "articles": [
+    {"jour": "Lundi 30 novembre", "rubrique": "Focus", "titre": "COP31 : face au dépassement de 1,5 °C, l’idée de refroidir la planète", "auteur": "Michael Jacobs, republié de The Conversation"},
+    {"jour": "Mardi 1er décembre", "rubrique": "Études et réflexions", "titre": "Une bulle stratégique : ni Yalta 2, ni altruisme multilatéral à Shenzhen", "auteur": "Une tribune de Hassan Hami"},
+    {"jour": "Mardi 1er décembre", "rubrique": "Genève internationale", "titre": "Soudan : quand les ressources naturelles deviennent le carburant de la guerre, le commerce mondial face à ses responsabilités", "auteur": "Inès Armand"},
+    {"jour": "Mercredi 2 décembre", "rubrique": "Histoire", "titre": "Kouriles du Sud : les tombes japonaises de l’autre côté du détroit", "auteur": "Jean-René Belliard"},
+    {"jour": "Mercredi 2 décembre", "rubrique": "Genève internationale", "titre": "L’impasse de Genève sur les armes autonomes : la géopolitique du temps gagné", "auteur": "Dina Abi Saab"},
+    {"jour": "Jeudi 3 décembre", "rubrique": "Cyber", "titre": "Deux maîtres, une seule donnée. Le Canada entre la voiture chinoise et le nuage américain", "auteur": "Didier Aubrais"},
+    {"jour": "Jeudi 3 décembre", "rubrique": "Conflits", "titre": "Yémen : Aden menacée, les forces gouvernementales se replient", "auteur": "Jean-René Belliard"},
+    {"jour": "Vendredi 4 décembre", "rubrique": "Cyber", "titre": "Sécurité maritime : l’intelligence artificielle au cœur des nouvelles rivalités de puissance", "auteur": "Inès Armand"}
+  ]
+}

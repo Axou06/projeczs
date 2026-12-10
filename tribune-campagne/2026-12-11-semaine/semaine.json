@@ -1,0 +1,41 @@
+{
+ "dates_cover": "Du 7 au 11 décembre 2026",
+ "articles": [
+  {
+   "jour": "Lundi 7 décembre",
+   "rubrique": "Économie",
+   "titre": "Un « Davos turc » ? Le Forum de Palandöken met ses ambitions à l’épreuve",
+   "auteur": "Dina Abi Saab"
+  },
+  {
+   "jour": "Lundi 7 décembre",
+   "rubrique": "Conflits",
+   "titre": "Bras de fer entre le gouvernement libanais et le Hezbollah",
+   "auteur": "Jean-René Belliard"
+  },
+  {
+   "jour": "Mardi 8 décembre",
+   "rubrique": "Genève internationale",
+   "titre": "Jeux diplomatiques autour de deux candidates au secrétariat de l’ONU",
+   "auteur": "Olivier Bot"
+  },
+  {
+   "jour": "Mercredi 9 décembre",
+   "rubrique": "Analyse",
+   "titre": "Les îles Malouines : pourquoi Trump remet en question le soutien américain au Royaume-Uni",
+   "auteur": "Michelle D. Paranzino, republié de The Conversation"
+  },
+  {
+   "jour": "Mercredi 9 décembre",
+   "rubrique": "Analyse",
+   "titre": "La Syrie al-Sharaa a deux ans : la fin des illusions",
+   "auteur": "Fabrice Balanche"
+  },
+  {
+   "jour": "Vendredi 11 décembre",
+   "rubrique": "Économie",
+   "titre": "G20 Miami 2026 : la Chine montre la voie à suivre",
+   "auteur": "Guellab Abd Errahmane"
+  }
+ ]
+}
